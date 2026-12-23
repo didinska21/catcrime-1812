@@ -24,3 +24,11 @@ the scene is drawn shape by shape at twice final size, box-downsampled
 for smooth edges, and PNG-encoded with zlib. Deterministic -- two runs
 produce byte-identical output. No AI image generators, no external
 assets.
+
+## Scene notes
+
+Garden fence and flowering bushes behind, butterflies overhead, two
+leaves still falling through the air -- the crime happened seconds
+ago, and the culprit is posing for a portrait beside it. The gag is
+staged to read in one glance: proud chin first, toppled pot second,
+pawprint trail last.
